@@ -1,0 +1,53 @@
+{
+  "train": {
+    "images": 58,
+    "class_presence_images": {
+      "bubble": 41,
+      "default": 12,
+      "needle": 53,
+      "snake": 24,
+      "weldline": 13
+    },
+    "instances": {
+      "bubble": 98,
+      "default": 12,
+      "needle": 127,
+      "snake": 24,
+      "weldline": 22
+    }
+  },
+  "valid": {
+    "images": 13,
+    "class_presence_images": {
+      "bubble": 9,
+      "default": 3,
+      "needle": 12,
+      "snake": 5,
+      "weldline": 3
+    },
+    "instances": {
+      "bubble": 25,
+      "default": 3,
+      "needle": 34,
+      "snake": 5,
+      "weldline": 5
+    }
+  },
+  "test": {
+    "images": 18,
+    "class_presence_images": {
+      "bubble": 13,
+      "default": 2,
+      "needle": 17,
+      "snake": 8,
+      "weldline": 2
+    },
+    "instances": {
+      "bubble": 31,
+      "default": 2,
+      "needle": 35,
+      "snake": 8,
+      "weldline": 2
+    }
+  }
+}

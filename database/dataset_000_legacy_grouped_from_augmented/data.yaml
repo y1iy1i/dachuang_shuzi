@@ -1,0 +1,11 @@
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: bubble
+  1: default
+  2: needle
+  3: snake
+  4: weldline

@@ -1,0 +1,32 @@
+{
+  "train": {
+    "source_groups": 63,
+    "class_presence_by_source_group": {
+      "bubble": 45,
+      "default": 12,
+      "needle": 58,
+      "snake": 26,
+      "weldline": 12
+    }
+  },
+  "valid": {
+    "source_groups": 13,
+    "class_presence_by_source_group": {
+      "bubble": 9,
+      "default": 2,
+      "needle": 12,
+      "snake": 5,
+      "weldline": 3
+    }
+  },
+  "test": {
+    "source_groups": 13,
+    "class_presence_by_source_group": {
+      "bubble": 9,
+      "default": 3,
+      "needle": 12,
+      "snake": 6,
+      "weldline": 3
+    }
+  }
+}

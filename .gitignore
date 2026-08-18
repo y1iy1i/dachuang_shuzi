@@ -1,0 +1,28 @@
+# macOS / Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local environments and secrets
+.env
+.env.*
+.venv/
+venv/
+.ssh/
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+
+# Private datasets: keep metadata, never commit images or labels
+zy.v3i.yolov8/
+zy.v4-origin.yolov8/
+database/**/train/images/
+database/**/train/labels/
+database/**/valid/images/
+database/**/valid/labels/
+database/**/test/images/
+database/**/test/labels/
+
+# Roboflow export metadata contains private workspace URLs
+database/**/README.roboflow.txt
