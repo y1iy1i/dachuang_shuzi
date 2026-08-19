@@ -1,0 +1,8 @@
+# Derived from dataset_005_960_augmented with 80 QA-approved synthetic
+# bubble images appended to train only. Do not augment this dataset again.
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 5
+names: ['bubble', 'default', 'needle', 'snake', 'weldline']

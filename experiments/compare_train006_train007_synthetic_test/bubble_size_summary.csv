@@ -1,0 +1,9 @@
+model,size_bin,gt_count,true_positives,false_negatives,recall,conf,mask_match_iou,predictions,false_positives,precision
+train_006,small,10,4,6,0.4,0.1,0.5,,,
+train_006,medium,10,5,5,0.5,0.1,0.5,,,
+train_006,large,9,3,6,0.3333333333333333,0.1,0.5,,,
+train_006,all,29,12,17,0.41379310344827586,0.1,0.5,20,8,0.6
+train_007,small,10,3,7,0.3,0.1,0.5,,,
+train_007,medium,10,5,5,0.5,0.1,0.5,,,
+train_007,large,9,4,5,0.4444444444444444,0.1,0.5,,,
+train_007,all,29,12,17,0.41379310344827586,0.1,0.5,23,11,0.5217391304347826

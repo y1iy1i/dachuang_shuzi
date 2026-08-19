@@ -1,13 +1,6 @@
-train: ../train/images
-val: ../valid/images
-test: ../test/images
+train: train/images
+val: valid/images
+test: test/images
 
 nc: 5
 names: ['bubble', 'default', 'needle', 'snake', 'weldline']
-
-roboflow:
-  workspace: yiyis-workspace-9orpi
-  project: zy-hjdbh
-  version: 3
-  license: Private
-  url: https://app.roboflow.com/yiyis-workspace-9orpi/zy-hjdbh/3

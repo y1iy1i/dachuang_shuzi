@@ -1,0 +1,43 @@
+{
+  "base_dataset": "/home/yi/yolov8seg/database/dataset_005_960_augmented",
+  "output_dataset": "database/dataset_006_bubble_synthetic_960",
+  "candidate_batches": [
+    "synthetic_data/bubble_scale_001_seed101",
+    "synthetic_data/bubble_scale_001_seed102",
+    "synthetic_data/bubble_scale_001_seed103",
+    "synthetic_data/bubble_scale_001_seed104",
+    "synthetic_data/bubble_scale_001_seed105",
+    "synthetic_data/bubble_scale_001_seed106"
+  ],
+  "candidate_count": 120,
+  "qa_accepted_count": 101,
+  "qa_rejected_count": 19,
+  "selected_synthetic_count": 80,
+  "selected_categories": {
+    "small": 40,
+    "white": 20,
+    "medium": 20
+  },
+  "unique_background_sources": 21,
+  "unique_donor_sources": 21,
+  "qa_thresholds": {
+    "local_contrast_min": 20.0,
+    "mean_change_min": 15.0
+  },
+  "split_counts": {
+    "train": {
+      "images": 660,
+      "labels": 660
+    },
+    "valid": {
+      "images": 13,
+      "labels": 13
+    },
+    "test": {
+      "images": 18,
+      "labels": 18
+    }
+  },
+  "valid_test_unchanged": true,
+  "additional_augmentation_required": false
+}

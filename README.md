@@ -15,6 +15,11 @@
 
 - `train.py`：第一次正式基线训练。
 - `train_optimization_01.py`：第一次优化训练及固定测试集评估。
+- `train_cleaned_data_01.py`：修正标注增强数据的受控对比训练及固定测试集评估。
+- `train_resolution_960.py`：dataset_005 的 960×960 分辨率对比训练。
+- `train_007_bubble_synthetic.py`：加入 QA 合成气泡数据的严格对照训练。
+- `compare_models_corrected_test.py`：train_004/005 的同测试集公平比较。
+- `compare_train006_train007.py`：train_006/007 的 960 同测试集与气泡尺寸分档比较。
 - `predict.py`：图片、视频或摄像头推理。
 - `database/`：数据版本说明、划分清单和配置；实际图片、标签不上传 GitHub。
 - `experiments/`：每次训练的编号、参数和结果说明。
@@ -88,3 +93,28 @@ python predict.py /path/to/image.jpg \
 - Mask mAP50-95：0.487
 
 详细记录见 `experiments/train_003_yolov8s_seg_baseline/README.md`。
+
+## 修正标注对比训练
+
+参数和数据防误训检查见 `TRAIN_CLEANED_DATA_01_REVIEW.md`。确认
+`dataset_004_cleaned-dataset_augmented` 已替换为由修正标注生成的增强导出后运行：
+
+```bash
+python train_cleaned_data_01.py
+```
+
+## 960 分辨率与合成气泡实验
+
+`dataset_005_960_augmented` 用于 train_006。`dataset_006_bubble_synthetic_960`
+只在 train 中追加 80 张 QA 合成气泡图，valid/test 与 dataset_005 完全一致。
+
+```bash
+python train_resolution_960.py
+python train_007_bubble_synthetic.py
+python compare_train006_train007.py
+```
+
+同一 test、`conf=0.10`、Mask IoU=0.50 下，train_006 与 train_007 均检出
+12/29 个 bubble；train_007 的 bubble 误报由 8 境加到 11。因此合成数据实验没有
+稳定改善小气泡召回，详细指标见
+`experiments/compare_train006_train007_synthetic_test/`。

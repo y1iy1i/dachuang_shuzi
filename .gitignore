@@ -13,6 +13,10 @@ id_rsa*
 id_ed25519*
 *.pem
 *.key
+*.pt
+*.pth
+*.onnx
+*.engine
 
 # Private datasets: keep metadata, never commit images or labels
 zy.v3i.yolov8/
@@ -23,6 +27,17 @@ database/**/valid/images/
 database/**/valid/labels/
 database/**/test/images/
 database/**/test/labels/
+database/**/labels.cache
 
 # Roboflow export metadata contains private workspace URLs
 database/**/README.roboflow.txt
+
+# Raw local exports and generated review artifacts
+database/test01.v5-960.yolov8/
+database/原始标注数据集/
+dataset_audit_v2/
+test_threshold_review_004/
+synthetic_data/
+runs/
+outputs/
+experiments/**/weights/

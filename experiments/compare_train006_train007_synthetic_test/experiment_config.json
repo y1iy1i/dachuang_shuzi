@@ -1,0 +1,21 @@
+{
+  "dataset": "/home/yi/yolov8seg/database/dataset_006_bubble_synthetic_960/data.yaml",
+  "models": {
+    "train_006": "/home/yi/yolov8seg/experiments/train_006_resolution_960_yolov8s_seg/weights/best.pt",
+    "train_007": "/home/yi/yolov8seg/experiments/train_007_bubble_synthetic_960_yolov8s_seg/weights/best.pt"
+  },
+  "imgsz": 960,
+  "batch": 6,
+  "device": 0,
+  "workers": 8,
+  "nms_iou": 0.7,
+  "standard_conf": 0.001,
+  "fixed_conf": 0.1,
+  "mask_match_iou": 0.5,
+  "max_det": 300,
+  "bubble_area_bins_px": {
+    "small": "<= 146",
+    "medium": "147..434",
+    "large": ">= 435"
+  }
+}
