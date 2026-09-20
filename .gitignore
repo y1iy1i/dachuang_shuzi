@@ -41,3 +41,6 @@ synthetic_data/
 runs/
 outputs/
 experiments/**/weights/
+# GPU training outputs are kept on the Ubuntu training host; experiment metrics
+# and conclusions belong in EXPERIMENTS_INDEX.md instead.
+experiments/train_*/

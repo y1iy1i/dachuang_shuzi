@@ -20,6 +20,8 @@
 - `train_007_bubble_synthetic.py`：加入 QA 合成气泡数据的严格对照训练。
 - `compare_models_corrected_test.py`：train_004/005 的同测试集公平比较。
 - `compare_train006_train007.py`：train_006/007 的 960 同测试集与气泡尺寸分档比较。
+- `EXPERIMENTS_INDEX.md`：训练编号、数据版本、唯一变量和结论的统一索引。
+- `WORKFLOW.md`：本地编写、GitHub同步、Ubuntu训练及结果归档的固定流程。
 - `predict.py`：图片、视频或摄像头推理。
 - `database/`：数据版本说明、划分清单和配置；实际图片、标签不上传 GitHub。
 - `experiments/`：每次训练的编号、参数和结果说明。
@@ -118,3 +120,6 @@ python compare_train006_train007.py
 12/29 个 bubble；train_007 的 bubble 误报由 8 境加到 11。因此合成数据实验没有
 稳定改善小气泡召回，详细指标见
 `experiments/compare_train006_train007_synthetic_test/`。
+
+下一项单变量实验使用 `train_008_mask_ratio_2.py`：回到 dataset_005，保持
+train_006 的其余参数不变，仅将 `mask_ratio` 从 4 改为 2。
